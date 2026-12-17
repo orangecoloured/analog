@@ -22,20 +22,20 @@
     "globals": "17.15.0",
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
-    "prettier": "3.10.2",
-    "typescript-eslint": "8.75.0",
-    "vite": "8.4.2"
+    "prettier": "3.10.3",
+    "typescript-eslint": "8.76.0",
+    "vite": "8.4.4"
   },
   "dependencies": {
     "@libsql/client": "0.18.0",
     "@netlify/functions": "7.0.0",
     "@netlify/vite-plugin": "3.2.0",
-    "@vercel/node": "40.0.0",
-    "ioredis": "6.1.1",
-    "mongodb": "7.10.0",
+    "@vercel/node": "41.0.2",
+    "ioredis": "6.2.0",
+    "mongodb": "7.10.1",
     "pg": "8.23.1",
     "toad-scheduler": "4.2.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3",
     "uuid": "14.0.3"
   },
