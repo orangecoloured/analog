@@ -1,6 +1,6 @@
 {
   "name": "analog",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "A minimal analytics tool to self-host.",
   "main": "index.js",
   "scripts": {
@@ -19,20 +19,20 @@
     "@types/pg": "8.23.1",
     "concurrently": "10.1.0",
     "eslint": "10.17.0",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "husky": "9.1.7",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "prettier": "3.10.3",
-    "typescript-eslint": "8.76.0",
-    "vite": "8.4.4"
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.5"
   },
   "dependencies": {
     "@libsql/client": "0.18.0",
     "@netlify/functions": "7.1.1",
     "@netlify/vite-plugin": "3.2.0",
-    "@vercel/node": "42.0.0",
+    "@vercel/node": "44.0.0",
     "ioredis": "6.2.0",
-    "mongodb": "7.10.1",
+    "mongodb": "8.0.0",
     "pg": "8.23.1",
     "toad-scheduler": "4.2.0",
     "tsx": "4.23.16",

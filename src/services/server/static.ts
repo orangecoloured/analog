@@ -7,7 +7,18 @@ import fs from "fs";
 
 export const staticServer = (parsedUrl: UrlWithParsedQuery, res: ServerResponse<IncomingMessage> & { req: IncomingMessage }) => {
   const pathname = parsedUrl.pathname as string;
-  const filePath = path.join(STATIC_DIR, pathname === "/" ? "index.html" : pathname);
+  const requestedPath = pathname === "/" ? "index.html" : pathname.replace(/^\/+/, "");
+  const staticRoot = path.resolve(STATIC_DIR);
+  const filePath = path.resolve(staticRoot, requestedPath);
+
+  // rejects paths that resolve outside of the STATIC_DIR
+  // bug found by ucsurf
+  if (filePath !== staticRoot && !filePath.startsWith(`${staticRoot}${path.sep}`)) {
+    res.writeHead(404, { "Content-Type": "text/plain" });
+    res.end("Not Found");
+
+    return;
+  }
 
   fs.readFile(filePath, (error, data) => {
     if (error) {
